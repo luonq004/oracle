@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+
+@import 'tw-animate-css';
+
+body {
+  background-color: #060606;
+  margin: 0;
+  overflow-x: hidden;
+}
